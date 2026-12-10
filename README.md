@@ -43,20 +43,6 @@ Games are released with a publishing partner, who handles market testing, publis
 | Platforms | Android, iOS |
 | Website | HTML, CSS, JavaScript, hosted on GitHub Pages |
 
-## Website structure
-
-```
-.
-├── index.html            # Home page
-├── privacy-policy.html   # Privacy policy for our games and website
-├── README.md
-└── assets/
-    └── images/
-        ├── favicon.png       # Browser tab icon
-        ├── logo-black.png    # Header logo
-        └── logo-purple.png   # Hero logo
-```
-
 ## Games
 
 Our first titles are in development. Store links will be added here at launch.
